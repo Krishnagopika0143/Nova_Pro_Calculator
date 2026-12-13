@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova | Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <section class="calculator">
+
+            <header class="header">
+                <div class="brand">
+                    <span class="brand-icon">✦</span>
+                    <div>
+                        <h1>NOVA</h1>
+                        <p>SMART CALCULATOR</p>
+                    </div>
+                </div>
+                <span class="version">PRO</span>
+            </header>
+
+            <div class="display">
+                <div class="history" id="history"></div>
+                <input type="text" id="display" value="0" readonly>
+            </div>
+
+            <div class="keypad">
+                <button class="function" data-value="AC">AC</button>
+                <button class="function" data-value="DEL">DEL</button>
+                <button class="function" data-value="%">%</button>
+                <button class="operator" data-value="/">÷</button>
+
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+                <button class="operator" data-value="*">×</button>
+
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+                <button class="operator" data-value="-">−</button>
+
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+                <button class="operator" data-value="+">+</button>
+
+                <button data-value="00">00</button>
+                <button data-value="0">0</button>
+                <button data-value=".">.</button>
+                <button class="equal" data-value="=">=</button>
+            </div>
+
+            <footer>
+                <span>DESIGNED WITH PRECISION</span>
+                <span>✦ NOVA PRO</span>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
